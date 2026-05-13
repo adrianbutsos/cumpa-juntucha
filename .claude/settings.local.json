@@ -19,7 +19,8 @@
       "Edit",
       "Glob",
       "Grep",
-      "Bash([ -f .env ])"
+      "Bash([ -f .env ])",
+      "Bash(npx skills *)"
     ]
   }
 }
